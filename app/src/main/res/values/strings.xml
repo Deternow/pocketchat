@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">轻聊 AI</string>
+    <string name="exit_confirm_title">退出轻聊 AI</string>
+    <string name="exit_confirm_message">确定要退出应用吗？</string>
+    <string name="exit_confirm_ok">退出</string>
+    <string name="exit_confirm_cancel">取消</string>
+</resources>

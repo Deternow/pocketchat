@@ -1,0 +1,12 @@
+{
+  "name": "pocketchat-android",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-first Android chat client for OpenAI-compatible APIs",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.cjs",
+    "preview:build": "node scripts/build-preview.cjs"
+  },
+  "devDependencies": { "jsdom": "^31.0.1" }
+}
